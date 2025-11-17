@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="16" fill="url(#playbook-gradient)"/>
+  <path d="M22 18H42V48H22V18Z" stroke="white" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22 26H42" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M28 32L32 36L40 28" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="28" cy="36" r="2.5" fill="white"/>
+  <defs>
+    <linearGradient id="playbook-gradient" x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19C37D"/>
+      <stop offset="1" stop-color="#5A63FF"/>
+    </linearGradient>
+  </defs>
+</svg>
